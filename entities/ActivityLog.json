@@ -1,0 +1,35 @@
+{
+  "type": "object",
+  "properties": {
+    "action": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "device_id": {
+      "type": "string"
+    },
+    "device_name": {
+      "type": "string"
+    },
+    "user_email": {
+      "type": "string"
+    },
+    "organization_id": {
+      "type": "string"
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "Device",
+        "Compliance",
+        "Security",
+        "Sync",
+        "User"
+      ]
+    }
+  },
+  "required": [],
+  "name": "ActivityLog"
+}

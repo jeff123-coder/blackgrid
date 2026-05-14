@@ -1,0 +1,94 @@
+{
+  "type": "object",
+  "properties": {
+    "device_name": {
+      "type": "string"
+    },
+    "assigned_user": {
+      "type": "string"
+    },
+    "assigned_user_email": {
+      "type": "string"
+    },
+    "compliance_status": {
+      "type": "string",
+      "enum": [
+        "Compliant",
+        "Non-Compliant",
+        "Unknown",
+        "Pending"
+      ]
+    },
+    "health_status": {
+      "type": "string",
+      "enum": [
+        "Healthy",
+        "Warning",
+        "Critical",
+        "Offline"
+      ]
+    },
+    "last_sync": {
+      "type": "string"
+    },
+    "os_type": {
+      "type": "string",
+      "enum": [
+        "Windows",
+        "macOS",
+        "iOS",
+        "Android",
+        "Linux"
+      ]
+    },
+    "os_version": {
+      "type": "string"
+    },
+    "encryption_status": {
+      "type": "string",
+      "enum": [
+        "Encrypted",
+        "Not Encrypted",
+        "Pending"
+      ]
+    },
+    "device_model": {
+      "type": "string"
+    },
+    "serial_number": {
+      "type": "string"
+    },
+    "enrollment_date": {
+      "type": "string"
+    },
+    "battery_level": {
+      "type": "number"
+    },
+    "storage_free_gb": {
+      "type": "number"
+    },
+    "storage_total_gb": {
+      "type": "number"
+    },
+    "issues": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "installed_apps": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "organization_id": {
+      "type": "string"
+    },
+    "location": {
+      "type": "string"
+    }
+  },
+  "required": [],
+  "name": "Device"
+}
