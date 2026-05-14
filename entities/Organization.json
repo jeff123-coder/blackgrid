@@ -1,0 +1,29 @@
+{
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string"
+    },
+    "size": {
+      "type": "string",
+      "enum": [
+        "1-50",
+        "51-200",
+        "201-500",
+        "501-1000",
+        "1000+"
+      ]
+    },
+    "microsoft_connected": {
+      "type": "boolean"
+    },
+    "tenant_id": {
+      "type": "string"
+    },
+    "admin_email": {
+      "type": "string"
+    }
+  },
+  "required": [],
+  "name": "Organization"
+}
